@@ -54,7 +54,7 @@ public class GeminiService {
                 + (req.getCategory().equals("laptop") ? "laptops" : "smartphones") + ". You only output valid JSON.";
 
         Map<String, Object> body = Map.of(
-                "model", "llama-3.3-70b-versatile",
+                "model", "openai/gpt-oss-20b",
                 "messages", List.of(
                         Map.of("role", "system", "content", systemMessage),
                         Map.of("role", "user", "content", prompt)
